@@ -1,0 +1,9 @@
+ultralytics>=8.3        # YOLOv8 (pulls in PyTorch, NumPy, OpenCV)
+pyarrow>=15             # Argoverse 2 .feather files
+requests>=2.31
+pandas>=2.0
+google-genai>=1.0       # Gemini with function calling
+python-dotenv>=1.0
+streamlit>=1.40         # optional page (app.py)
+altair>=5.0
+pytest>=8.0

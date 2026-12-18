@@ -1,0 +1,76 @@
+{
+ "vision_only": {
+  "recordings": 20,
+  "correct": 19,
+  "accuracy": 0.95,
+  "within_one_level": 1.0,
+  "false_alarms": 0,
+  "misses": 1,
+  "no_answer": 0,
+  "alert_recall": 1.0,
+  "alert_precision": 1.0,
+  "confusion": {
+   "none": {
+    "none": 5,
+    "low": 0,
+    "medium": 0,
+    "high": 0
+   },
+   "low": {
+    "none": 1,
+    "low": 4,
+    "medium": 0,
+    "high": 0
+   },
+   "medium": {
+    "none": 0,
+    "low": 0,
+    "medium": 5,
+    "high": 0
+   },
+   "high": {
+    "none": 0,
+    "low": 0,
+    "medium": 0,
+    "high": 5
+   }
+  }
+ },
+ "vision_lidar": {
+  "recordings": 20,
+  "correct": 19,
+  "accuracy": 0.95,
+  "within_one_level": 1.0,
+  "false_alarms": 0,
+  "misses": 1,
+  "no_answer": 0,
+  "alert_recall": 1.0,
+  "alert_precision": 1.0,
+  "confusion": {
+   "none": {
+    "none": 5,
+    "low": 0,
+    "medium": 0,
+    "high": 0
+   },
+   "low": {
+    "none": 1,
+    "low": 4,
+    "medium": 0,
+    "high": 0
+   },
+   "medium": {
+    "none": 0,
+    "low": 0,
+    "medium": 5,
+    "high": 0
+   },
+   "high": {
+    "none": 0,
+    "low": 0,
+    "medium": 0,
+    "high": 5
+   }
+  }
+ }
+}

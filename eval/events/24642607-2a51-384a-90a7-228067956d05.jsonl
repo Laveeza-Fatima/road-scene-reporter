@@ -1,0 +1,64 @@
+{"t": 0.0, "source": "camera", "objects": {"car": 10}, "people": []}
+{"t": 0.0, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 0.5, "source": "camera", "objects": {"car": 10}, "people": []}
+{"t": 0.5, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 1.0, "source": "camera", "objects": {"car": 9}, "people": []}
+{"t": 1.0, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 1.5, "source": "camera", "objects": {"car": 8, "truck": 1}, "people": []}
+{"t": 1.5, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 2.0, "source": "camera", "objects": {"car": 8}, "people": []}
+{"t": 2.0, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 2.5, "source": "camera", "objects": {"car": 5, "truck": 1}, "people": []}
+{"t": 2.5, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 3.0, "source": "camera", "objects": {"car": 8, "truck": 1}, "people": []}
+{"t": 3.0, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 3.5, "source": "camera", "objects": {"car": 8, "truck": 1}, "people": []}
+{"t": 3.5, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 4.0, "source": "camera", "objects": {"car": 8}, "people": []}
+{"t": 4.0, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 4.5, "source": "camera", "objects": {"car": 5, "truck": 1}, "people": []}
+{"t": 4.5, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 5.0, "source": "camera", "objects": {"car": 5}, "people": []}
+{"t": 5.0, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 5.5, "source": "camera", "objects": {"car": 3}, "people": []}
+{"t": 5.5, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 6.0, "source": "camera", "objects": {"car": 3}, "people": []}
+{"t": 6.0, "source": "lidar", "path_clear_m": null, "people": []}
+{"t": 6.5, "source": "camera", "objects": {"car": 2}, "people": []}
+{"t": 6.5, "source": "lidar", "path_clear_m": 37.28, "people": []}
+{"t": 7.0, "source": "camera", "objects": {"car": 2}, "people": []}
+{"t": 7.0, "source": "lidar", "path_clear_m": 32.47, "people": []}
+{"t": 7.5, "source": "camera", "objects": {"car": 2}, "people": []}
+{"t": 7.5, "source": "lidar", "path_clear_m": 27.73, "people": []}
+{"t": 8.0, "source": "camera", "objects": {"car": 4}, "people": []}
+{"t": 8.0, "source": "lidar", "path_clear_m": 23.36, "people": []}
+{"t": 8.5, "source": "camera", "objects": {"car": 4, "truck": 1}, "people": []}
+{"t": 8.5, "source": "lidar", "path_clear_m": 19.53, "people": []}
+{"t": 9.0, "source": "camera", "objects": {"car": 4}, "people": []}
+{"t": 9.0, "source": "lidar", "path_clear_m": 16.53, "people": []}
+{"t": 9.5, "source": "camera", "objects": {"car": 5, "truck": 1}, "people": []}
+{"t": 9.5, "source": "lidar", "path_clear_m": 14.08, "people": []}
+{"t": 10.0, "source": "camera", "objects": {"car": 5, "truck": 1}, "people": []}
+{"t": 10.0, "source": "lidar", "path_clear_m": 12.07, "people": []}
+{"t": 10.5, "source": "camera", "objects": {"car": 6, "truck": 1}, "people": []}
+{"t": 10.5, "source": "lidar", "path_clear_m": 10.59, "people": []}
+{"t": 11.0, "source": "camera", "objects": {"car": 5, "truck": 1}, "people": []}
+{"t": 11.0, "source": "lidar", "path_clear_m": 9.52, "people": []}
+{"t": 11.5, "source": "camera", "objects": {"car": 4, "truck": 2, "person": 1}, "people": [{"id": 0, "conf": 0.387, "box": [875.1, 1095.7, 945.9, 1150.4], "est_x_m": 57.1, "est_y_m": -3.3, "level": "none"}]}
+{"t": 11.5, "source": "lidar", "path_clear_m": 8.91, "people": []}
+{"t": 12.0, "source": "camera", "objects": {"car": 4, "truck": 1}, "people": []}
+{"t": 12.0, "source": "lidar", "path_clear_m": 8.81, "people": []}
+{"t": 12.5, "source": "camera", "objects": {"car": 4, "truck": 1}, "people": []}
+{"t": 12.5, "source": "lidar", "path_clear_m": 9.76, "people": []}
+{"t": 13.0, "source": "camera", "objects": {"car": 5, "truck": 2}, "people": []}
+{"t": 13.0, "source": "lidar", "path_clear_m": 11.57, "people": []}
+{"t": 13.5, "source": "camera", "objects": {"car": 5, "truck": 2}, "people": []}
+{"t": 13.5, "source": "lidar", "path_clear_m": 13.45, "people": []}
+{"t": 14.0, "source": "camera", "objects": {"car": 5, "truck": 1}, "people": []}
+{"t": 14.0, "source": "lidar", "path_clear_m": 15.2, "people": []}
+{"t": 14.5, "source": "camera", "objects": {"car": 4, "truck": 1}, "people": []}
+{"t": 14.5, "source": "lidar", "path_clear_m": 16.88, "people": []}
+{"t": 15.0, "source": "camera", "objects": {"car": 5, "truck": 1}, "people": []}
+{"t": 15.0, "source": "lidar", "path_clear_m": 18.77, "people": []}
+{"t": 15.5, "source": "camera", "objects": {"car": 6, "bicycle": 1, "person": 1}, "people": [{"id": 0, "conf": 0.728, "box": [1411.2, 1027.4, 1549.4, 1330.9], "est_x_m": 11.7, "est_y_m": -3.8, "level": "medium"}]}
+{"t": 15.5, "source": "lidar", "path_clear_m": 20.97, "people": [{"id": 0, "x_m": 12.23, "y_m": -3.94, "n_points": 96, "level": "medium"}]}

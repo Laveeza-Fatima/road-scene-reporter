@@ -1,0 +1,40 @@
+{
+ "moments": {
+  "vision_only": {
+   "moments": 640,
+   "accuracy": 0.839,
+   "false_alarms": 14,
+   "misses": 89,
+   "alert_recall": 0.824,
+   "alert_precision": 0.946,
+   "alert_moments_in_truth": 85
+  },
+  "vision_lidar": {
+   "moments": 640,
+   "accuracy": 0.881,
+   "false_alarms": 8,
+   "misses": 68,
+   "alert_recall": 0.906,
+   "alert_precision": 1.0,
+   "alert_moments_in_truth": 85
+  }
+ },
+ "position_error": {
+  "matched_people": 424,
+  "with_lidar_measurement": 396,
+  "lidar_coverage": 0.934,
+  "on_people_with_lidar": {
+   "camera_median_m": 1.49,
+   "camera_p90_m": 7.52,
+   "lidar_median_m": 0.12,
+   "lidar_p90_m": 0.35,
+   "camera_lateral_median_m": 0.29,
+   "lidar_lateral_median_m": 0.08
+  },
+  "camera_median_all_m": 1.64,
+  "within_1m": {
+   "camera": 0.384,
+   "lidar": 0.942
+  }
+ }
+}
